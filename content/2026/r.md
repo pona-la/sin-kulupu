@@ -9,7 +9,7 @@ Isn't language something magical? That we can understand each other in such deta
 ⚂ = sitelen pona
 
 * The [Results of the August 2026 Toki Pona census](https://tokiponacensus.github.io/results2026/) are out!
-* There are more studies to be filled out! Here's a [Toki Pona Ethnographic Survey](https://docs.google.com/forms/d/e/1FAIpQLSekg6DGWwPzqgcDw8_7xR2r3XzsxY74AeyIv23H6TX-pSAKLg/viewform)) about toki pona, LGBTQ+/queer identity, and neurodiversity.
+* There are more studies to be filled out! Here's a [Toki Pona Ethnographic Survey](https://docs.google.com/forms/d/e/1FAIpQLSekg6DGWwPzqgcDw8_7xR2r3XzsxY74AeyIv23H6TX-pSAKLg/viewform) about toki pona, LGBTQ+/queer identity, and neurodiversity.
 * And here is a survey about [conlangs and identity](https://forms.gle/zjEiXe6xN1UJ5yqK9), more wide-reaching! A quick note: The author unfortunately is limited in what is allowed to change, and asks (as acknowledged on the third page of the form) that references to "Klingon, Dothraki or Tolkienian languages" or similar should be interpreted as any conlang, despite what it says in individual fields.
 * Wasona is now available in [Indonesian](https://wasona.com/id/), [Esperanto](https://wasona.com/eo/), [Interslavic](https://wasona.com/isv/), and [Korean](https://wasona.com/ko/) -- good job, translators! If you're interested in translating or proofreading in a language you're fluent in, feel free to reach out.
 
