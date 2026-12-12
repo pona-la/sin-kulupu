@@ -25,7 +25,7 @@ I don't know where you are when you read this - inside or outside, between 2 thi
 
 ### Videos in toki pona
 
-* kokosila Mali bought jan Sate's [ilo musi 8](https://youtu.be/1wUA6hpResE)!
+* kokosila Malin bought jan Sate's [ilo musi 8](https://youtu.be/1wUA6hpResE)!
 * During the monthly crossover between [Ma Toki Pona VR](https://toki.social/@TokiPonaVR) and Projekto Babel, pipi Lake talked about [bugs](https://youtu.be/fOzcn7PWmHY)!
 * And jan Keta talked about [Uchikubi Gokumon Doukoukai](https://www.youtube.com/watch?v=OW57n7G46rg)!
 * jan Lakuse released the [first episode of a podcast](https://www.youtube.com/watch?v=KZu1oVeyP6I)!
