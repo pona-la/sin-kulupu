@@ -33,7 +33,7 @@ I don't know where you are when you read this - inside or outside, between 2 thi
 ### Games
 
 * jan Jalukin released a demo of an original visual novel/interactive fiction game called ⚂[Toki Doki Toki Pona](https://www.reddit.com/r/tokipona/comments/1y9clh1/demo_version_of_toki_doki_toki_pona_visual/) which you can ⚂[try out right now](https://github.com/halkuncode/TokiDokiRelease/releases)!
-* jan Silan played [Timberborn](https://youtu.be/qY2OO22dgio), and [again](https://youtu.be/bQOpvNkljp4), and [some more](https://youtu.be/hMCSG1CtyUA), [and more Timberborn](https://youtu.be/kZgKOgLmK0U)! The beavers are progressing nicely.
+* jan Silan played [Timberborn](https://youtube.com/playlist?list=PLAFjtwABybKw&si=ycp2TdGIP6EnUNuw)! The beavers are progressing nicely.
 * jan Silan also played Min-- no, [Craftmine](https://youtu.be/f9SXIAASjYM) and then [more Craftmine](https://youtu.be/dNO0AgfpYEY)!
 
 ### Reading
